@@ -19,6 +19,6 @@
   "devDependencies": {
     "@stitch/cart": "workspace:*",
     "@stitch/lang": "workspace:*",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   }
 }
